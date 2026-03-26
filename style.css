@@ -1,0 +1,49 @@
+body{
+        background-color: #433E3E;
+}
+img{
+    height: 400px;
+}
+.img1{
+    margin-left:70px;
+}
+.img2{
+    margin-left:70px;
+}
+.img3{
+   margin-left:70px;  
+}
+.img4{
+    margin-left:70px; 
+}
+.img5{
+    margin-left:70px;
+    height: 500px;
+}
+.rrr{
+  height: 475px;  
+}
+.img6{
+ height: 450px;  
+ width:450px;
+}
+.sss{
+  height: 450px;  
+ width:450px;  
+}
+.pol{
+
+width:600px;
+}
+.pool{
+   width:1000px; 
+}
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+p{
+    color:blanchedalmond;
+}
